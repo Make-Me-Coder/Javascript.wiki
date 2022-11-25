@@ -2,3 +2,4 @@
 
 * [ ] `main`
 * [ ] `feature-loops`
+* [ ] `feature-objects`
